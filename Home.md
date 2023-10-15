@@ -12,13 +12,6 @@
 
 -[GitStructure]
 
-## График работы
-
-Кто?
-
-## Правила работы
-
-В разработке
 
 ## 
 ![TotalFrigidDutchshepherddog-size_restricted](https://user-images.githubusercontent.com/93591263/225295609-a0306124-3b73-4803-8061-8d695ea16bd9.gif)
